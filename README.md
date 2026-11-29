@@ -1,6 +1,6 @@
 # Keerthi Sri Harsha — Portfolio
 
-A responsive, static personal portfolio built with HTML, CSS and vanilla JavaScript. It can be deployed directly to GitHub Pages, Vercel, Netlify or any static host.
+A responsive, static personal portfolio built with HTML, CSS and vanilla JavaScript. The site is ready to deploy on GitHub Pages, Vercel, Netlify or any static host.
 
 ## Run locally
 Open `index.html` in a browser, or run a local server:
@@ -12,20 +12,20 @@ python -m http.server 5500
 Then visit http://localhost:5500.
 
 ## Deploy with Vercel
-1. Create a new public GitHub repository named `keerthi-portfolio`.
-2. Upload all files and folders from this project to the repository root.
-3. In Vercel, choose **Add New → Project**, import `keerthi-portfolio`.
-4. Framework preset: **Other**. Build command: leave empty. Output directory: `.`.
+1. Sign in to Vercel and choose **Add New → Project**.
+2. Import the `harsha-0074/keerthi-portfolio` GitHub repository.
+3. Set Framework Preset to **Other**.
+4. Leave the Build Command empty and set Output Directory to `.`.
 5. Deploy.
 
 ## Deploy with GitHub Pages
-1. Push the project files to the `main` branch.
-2. Open repository Settings → Pages.
-3. Under Build and deployment, choose **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then Save.
+1. Open this repository's **Settings → Pages**.
+2. Under Build and deployment, choose **Deploy from a branch**.
+3. Select branch `main` and folder `/ (root)`, then Save.
+4. Wait for GitHub Pages to publish the site; the published URL will appear in the Pages settings.
 
 ## Personal details
-The content is based on the supplied Cognizant resume. The LinkedIn profile URL and live project URLs were not supplied, so they are intentionally not fabricated. Add them when confirmed.
+The portfolio content is based on the supplied resume. A LinkedIn profile URL and live project demo URLs were not supplied, so they are intentionally not fabricated. Add them when confirmed.
 
 ## Resume
-The supplied PDF is included at `assets/Cognizant_Resume.pdf`.
+A one-page PDF version of the resume content is included at `assets/Cognizant_Resume.pdf`.
