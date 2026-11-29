@@ -25,7 +25,7 @@ Then visit http://localhost:5500.
 4. Wait for GitHub Pages to publish the site; the published URL will appear in the Pages settings.
 
 ## Personal details
-The portfolio content is based on the supplied resume. A LinkedIn profile URL and live project demo URLs were not supplied, so they are intentionally not fabricated. Add them when confirmed.
+The portfolio content is based on the supplied resume. Every project card includes a GitHub repository link. Zenkai and RetinaX are included as additional featured project references and visibly credited to their original repository owner.
 
 ## Resume
 A one-page PDF version of the resume content is included at `assets/Cognizant_Resume.pdf`.
